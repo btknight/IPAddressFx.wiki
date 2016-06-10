@@ -1,39 +1,37 @@
 IPAddressFx is a Microsoft Excel plug-in that adds functions for working with IP addressing.  Make Excel do a ping sweep or a port scan!
 
-## Installation and COM Registration
+# Installation and COM Registration
 
-Install .NET CLR 4.0, if it is not already on your system.
-Copy the DLL to a folder somewhere on the system that is accessible to your user profile.  Your downloads folder may be an expedient location, or a subfolder under there.
-Right-click on the file, choose Properties.  Click the "Unblock" button at the bottom of the page.
-Find cmd.exe on the system.  Right-click on the file, and "Run as Administrator".
-Enter the following:
-	CD c:\windows\Microsoft.NET\Framework64\v4.0*
-	regasm <full-path-to-dll> /codebase
-The DLL is now registered for COM interop, required for Excel to use the DLL.
+* Install .NET CLR 4.0, if it is not already on your system.
+* Copy the DLL to a folder somewhere on the system that is accessible to your user profile.  Your downloads folder may be an expedient location, or a subfolder under there.
+* Right-click on the file, choose Properties.  Click the "Unblock" button at the bottom of the page.
+* Find cmd.exe on the system.  Right-click on the file, and "Run as Administrator".
+* Enter the following:
+> `CD c:\windows\Microsoft.NET\Framework64\v4.0*
+regasm <full-path-to-dll> /codebase`
+* The DLL is now registered for COM interop, required for Excel to use the DLL.
 
 ### Enable for use in Excel
 
-Open Excel.
-Go to File ribbon, choose Options, and choose the Add-ins tab.
-Click on "Manage Excel Add-ins".
-Click on the Automation button.
-A long list of COM objects will be displayed.  Find "IPAddressFX.IPAddressFX."
-Click OK.  The functions should now be ready for use in Excel.
+* Open Excel.
+* Go to File ribbon, choose Options, and choose the Add-ins tab.
+* Click on "Manage Excel Add-ins".
+* Click on the Automation button.
+* A long list of COM objects will be displayed.  Find "IPAddressFX.IPAddressFX."
+* Click OK.  The functions should now be ready for use in Excel.
 
-## To use functions
+### To use functions
 
-Go to blank cell, click the "Fx" button.
-A pop-up window will describe various categories of functions available.  Select category "IPAddressFX.IPAddressFX" (should be at the bottom of the list).
-Choose your function.
+* Go to blank cell, click the "Fx" button.
+* A pop-up window will describe various categories of functions available.  Select category "IPAddressFX.IPAddressFX" (should be at the bottom of the list).
+* Choose your function.
 
 # Function help
 
-Unfortunately, I'm not smart enough to code pop-up help within Excel for these functions. 
-(From what I have read, it is a difficult task to code even basic help.)
-Help is available below, transcribed from the automatically-generated documentation from Visual Studio.  The source XML file is included also.
+Unfortunately, I'm not smart enough to code pop-up help within Excel for these functions. (From what I have read, it is a difficult task to code even basic help.) Help is available below, transcribed from the automatically-generated documentation from Visual Studio.  The source XML file is included also.
 
 **ConvertBitlenToMask4(Bitlen)**
-Given a VLSM bit length (the "nn" in ww.xx.yy.zz/nn), returns the full network mask.
+Given a VLSM bit length (the "nn" in ww.xx.yy.zz/nn), returns the full network mask.<br />
 Bitlen: Bit length, between 0 and 32
 Returns: Network mask in dotted-quad format
 
