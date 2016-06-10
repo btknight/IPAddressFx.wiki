@@ -28,77 +28,77 @@ regasm <full-path-to-dll> /codebase`
 
 # Function help
 
-Unfortunately, I'm not smart enough to code pop-up help within Excel for these functions. (From what I have read, it is a difficult task to code even basic help.) Help is available below, transcribed from the automatically-generated documentation from Visual Studio.  The source XML file is included also.
+Help for the functions within Excel is not available, so help is available below.
 
-**ConvertBitlenToMask4(Bitlen)**
+**ConvertBitlenToMask4(Bitlen)**<br />
 Given a VLSM bit length (the "nn" in ww.xx.yy.zz/nn), returns the full network mask.<br />
-Bitlen: Bit length, between 0 and 32
-Returns: Network mask in dotted-quad format
+Bitlen: Bit length, between 0 and 32<br />
+Returns: Network mask in dotted-quad format<br />
 
-**ConvertMaskToBitlen(Bitmask)**
-Given a network mask in dotted-quad format, returns the bit length of the mask (for VLSM-style notation - the "nn" in ww.xx.yy.zz/nn).
-Bitmask: Network mask in dotted-quad format
-Returns: Bit length
+**ConvertMaskToBitlen(Bitmask)**<br />
+Given a network mask in dotted-quad format, returns the bit length of the mask (for VLSM-style notation - the "nn" in ww.xx.yy.zz/nn).<br />
+Bitmask: Network mask in dotted-quad format<br />
+Returns: Bit length<br />
 
-**GetHostAddresses(Hostname)**
-Given a DNS name, attempts to resolve the hostname to one or more IP addresses.
-Hostname: Hostname to look up
-Returns: A list of IP addresses
+**GetHostAddresses(Hostname)**<br />
+Given a DNS name, attempts to resolve the hostname to one or more IP addresses.<br />
+Hostname: Hostname to look up<br />
+Returns: A list of IP addresses<br />
 
-**GetHostName(Address)**
-Given an IP address, attempts to resolve the address to a hostname. 
-Address: IP address to look up
-Returns: Hostname associated with the IP in reverse DNS
+**GetHostName(Address)**<br />
+Given an IP address, attempts to resolve the address to a hostname. <br />
+Address: IP address to look up<br />
+Returns: Hostname associated with the IP in reverse DNS<br />
 
-**Inet_aton(Address)**
-The Excel analogue of the traditional C function "inet_aton". Converts a dotted-quad IP address to a numeral. Useful for sorting.
-Address: IP address in dotted-quad format
-Returns: IP address in numerical format
+**Inet_aton(Address)**<br />
+The Excel analogue of the traditional C function "inet_aton". Converts a dotted-quad IP address to a numeral. Useful for sorting.<br />
+Address: IP address in dotted-quad format<br />
+Returns: IP address in numerical format<br />
 
-**Inet_ntoa(Address)**
-The Excel analogue of the traditional C function "inet_ntoa". Converts a numerical IP address to a dotted-quad.
-Address: IP address in numerical format
-Returns: IP address in dotted-quad format
+**Inet_ntoa(Address)**<br />
+The Excel analogue of the traditional C function "inet_ntoa". Converts a numerical IP address to a dotted-quad.<br />
+Address: IP address in numerical format<br />
+Returns: IP address in dotted-quad format<br />
 
-**IPAndNetmask4ToCIDRHost(Address, Bitmask)**
-Converts an IP address string and a netmask to VLSM slash-style notation (ww.xx.yy.zz/nn).
-Address: IP address
-Bitmask: Network mask
-Returns: IP address in VLSM slash-style notation
+**IPAndNetmask4ToCIDRHost(Address, Bitmask)**<br />
+Converts an IP address string and a netmask to VLSM slash-style notation (ww.xx.yy.zz/nn).<br />
+Address: IP address<br />
+Bitmask: Network mask<br />
+Returns: IP address in VLSM slash-style notation<br />
 
-**IPAndNetmask4ToCIDRNetwork(Address, Bitmask)**
-Takes an IP address string and a netmask string, and returns the VLSM notation for the network block where the IP address resides.
-Address: IP address in dotted-quad format
-Bitmask: Network mask in dotted-quad format
-Returns: Network block, in VLSM slash-style notation
+**IPAndNetmask4ToCIDRNetwork(Address, Bitmask)**<br />
+Takes an IP address string and a netmask string, and returns the VLSM notation for the network block where the IP address resides.<br />
+Address: IP address in dotted-quad format<br />
+Bitmask: Network mask in dotted-quad format<br />
+Returns: Network block, in VLSM slash-style notation<br />
 
-**IPAndNetmask4ToNetwork(Address, Bitmask)**
-Given an IP address and a network mask, returns the network block to which the IP belongs.
-Address: IP address in dotted-quad format
-Bitmask: Network mask in dotted-quad format
-Returns: IP address of the network block in dotted-quad format
+**IPAndNetmask4ToNetwork(Address, Bitmask)**<br />
+Given an IP address and a network mask, returns the network block to which the IP belongs.<br />
+Address: IP address in dotted-quad format<br />
+Bitmask: Network mask in dotted-quad format<br />
+Returns: IP address of the network block in dotted-quad format<br />
 
-**IsInSameNetwork4(Address1, Address2, Netmask)**
-Given an IP address and a network specification, returns a boolean indicating whether the single IP address exists within the network.
-Address1: First IP address to test
-Address2: Second IP address to test (can be a network block in VLSM slash-style notation)
-Netmask: Netmask (required if the network block is not in VLSM format)
-Returns: True if the IP's are in the same network, False if they are not
+**IsInSameNetwork4(Address1, Address2, Netmask)**<br />
+Given an IP address and a network specification, returns a boolean indicating whether the single IP address exists within the network.<br />
+Address1: First IP address to test<br />
+Address2: Second IP address to test (can be a network block in VLSM slash-style notation)<br />
+Netmask: Netmask (required if the network block is not in VLSM format)<br />
+Returns: True if the IP's are in the same network, False if they are not<br />
 
-**Ping(Address, NumPings, Timeout)**
-Given a single IP address, pings the target. Returns status in the cell.
-Address: IP address to ping, in dotted-quad format
-NumPings (optional): Number of times to ping the target (default 3)
-Timeout (optional): Length of time to wait for reply, in milliseconds (default 1000ms)
-Returns: Short line describing results
+**Ping(Address, NumPings, Timeout)**<br />
+Given a single IP address, pings the target. Returns status in the cell.<br />
+Address: IP address to ping, in dotted-quad format<br />
+NumPings (optional): Number of times to ping the target (default 3)<br />
+Timeout (optional): Length of time to wait for reply, in milliseconds (default 1000ms)<br />
+Returns: Short line describing results<br />
 
-**Summarize4(AddrRange)**
-Given a range of dotted-quad IP addresses, finds a single subnet that encapsulates all of the addresses listed.
-AddrRange: Range of IP addresses in dotted-quad format
-Returns: Network block, in VLSM slash-style format
+**Summarize4(AddrRange)**<br />
+Given a range of dotted-quad IP addresses, finds a single subnet that encapsulates all of the addresses listed.<br />
+AddrRange: Range of IP addresses in dotted-quad format<br />
+Returns: Network block, in VLSM slash-style format<br />
 
-**TCPConnect(Address, Port, Timeout)**
-Attempts a TCP connection to the given IP address and port.
-Address: IP address of the target
-Port: Target TCP port
-Timeout (optional): Timeout in milliseconds. (Defaults to 3000ms.)
+**TCPConnect(Address, Port, Timeout)**<br />
+Attempts a TCP connection to the given IP address and port.<br />
+Address: IP address of the target<br />
+Port: Target TCP port<br />
+Timeout (optional): Timeout in milliseconds. (Defaults to 3000ms.)<br />
