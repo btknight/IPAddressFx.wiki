@@ -7,8 +7,8 @@ IPAddressFx is a Microsoft Excel plug-in that adds functions for working with IP
 * Right-click on the file, choose Properties.  Click the "Unblock" button at the bottom of the page.
 * Find cmd.exe on the system.  Right-click on the file, and "Run as Administrator".
 * Enter the following:
-> `CD c:\windows\Microsoft.NET\Framework64\v4.0*`
-> `regasm <full-path-to-dll> /codebase`
+    CD c:\windows\Microsoft.NET\Framework64\v4.0*
+    regasm <full-path-to-dll> /codebase
 * The DLL is now registered for COM interop, required for Excel to use the DLL.
 
 ### Enable for use in Excel
